@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-11-26T09:41:26+00:00",
+  "updated_at": "2026-11-29T10:08:13+00:00",
   "runs": [
+    {
+      "date": "2026-11-29",
+      "jobs": [
+        {
+          "title": "Senior Mobile Application Developer (Flutter)",
+          "company": "ekthar (SMTHG.AI)",
+          "url": "https://www.linkedin.com/jobs/view/4495066669",
+          "location": "Abu Dhabi, UAE (Remote)",
+          "work_mode": "remote",
+          "seniority": "Senior (5–8 years)",
+          "posted_at": "2026-11-27",
+          "source": "LinkedIn",
+          "why_fit": "شغل Flutter/Dart أساسي مع native modules وplatform channels وClean Architecture ونشر على الستورز — ده بالظبط خبرتك. معلنة ريموت، بس اتأكد إنها مفتوحة لمصر قبل ما تقدم.",
+          "top": true,
+          "id": "17bdc4ad26fc"
+        },
+        {
+          "title": "Senior Mobile Developer (Flutter)",
+          "company": "Emdad By Elm",
+          "url": "https://www.linkedin.com/jobs/view/4494375667",
+          "location": "Riyadh, Saudi Arabia (Remote)",
+          "work_mode": "remote",
+          "seniority": "Mid–Senior (3+ years Flutter)",
+          "posted_at": "2026-11-24",
+          "source": "LinkedIn",
+          "why_fit": "الدور كله Flutter لـ iOS وAndroid مع APIs وcode reviews، ومتطلباته (٣+ سنين) أقل من خبرتك. ظاهرة في فلتر الريموت على LinkedIn بس ممكن تكون للسعودية بس — راجع الشروط.",
+          "top": true,
+          "id": "ad3b9c0fb173"
+        }
+      ],
+      "summary": "السوق هادي جداً في مصر آخر ٣ أيام: مفيش ولا وظيفة Flutter جديدة على LinkedIn مصر (وWuzzuf عامل حماية بوتات). لقيت فرصتين ريموت في الخليج مناسبين، أقواهم ekthar (SMTHG.AI) في أبوظبي."
+    },
     {
       "date": "2026-11-26",
       "jobs": [],
