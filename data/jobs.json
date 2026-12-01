@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-11-30T10:40:02+00:00",
+  "updated_at": "2026-12-01T10:05:37+00:00",
   "runs": [
+    {
+      "date": "2026-12-01",
+      "jobs": [
+        {
+          "title": "Senior Flutter Developer",
+          "company": "Sulfah",
+          "url": "https://wuzzuf.net/jobs/p/w6koedzmfnmy-senior-flutter-developer-sulfah-cairo-egypt",
+          "location": "Maadi, Cairo, Egypt",
+          "work_mode": "onsite",
+          "seniority": "Senior (4+ years)",
+          "posted_at": "2026-11-10",
+          "source": "Wuzzuf",
+          "why_fit": "دور Senior Flutter صريح في القاهرة، طالبين ٤ سنين خبرة و٤ مشاريع Flutter على الأقل، مع REST APIs وoffline storage وperformance tuning وربط بخدمات AI — ده بالظبط مستواك. خلي بالك إنها منشورة من حوالي ٣ أسابيع فقدّم بسرعة.",
+          "top": true,
+          "id": "3a025fe482c7"
+        }
+      ],
+      "summary": "النهارده السوق هادي جداً: لينكدإن مفيهوش ولا وظيفة Flutter في مصر آخر أسبوع، وبيت ووظف مفيهمش جديد يناسب. لقيت فرصة واحدة بس جديدة على الموقع: Senior Flutter في سلفة بالمعادي (منشورة من حوالي ٣ أسابيع بس لسه مفتوحة)."
+    },
     {
       "date": "2026-11-30",
       "jobs": [],
